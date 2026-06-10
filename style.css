@@ -1,0 +1,110 @@
+/* Mengatur font dan warna latar belakang seluruh halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Mengatur tampilan Judul (h1) */
+h1 {
+    color: #f9fafc;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Mengatur tampilan paragraf (p) */
+p {
+    color: #fafcfc;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Mengatur tampilan tombol agar terlihat modern */
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Efek saat tombol diarahkan oleh mouse (hover) */
+button:hover {
+    background-color: #2980b9;
+    transform: scale(1.05);
+}/* Mengatur tampilan dan ukuran gambar */
+.profile-img {
+    width: 150px;           /* Mengatur lebar gambar jadi 150 pixel */
+    height: 150px;          /* Mengatur tinggi gambar jadi 150 pixel */
+    border-radius: 50%;     /* Membuat gambar menjadi bulat sempurna */
+    object-fit: cover;      /* Memastikan gambar tidak gepeng/terdistorsi */
+    border: 4px solid #fff; /* Memberi bingkai putih di luar gambar */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Memberi efek bayangan halus */
+    margin-bottom: 20px;    /* Memberi jarak antara gambar dan judul h1 */
+}/* Jika ukuran layar maksimal 600px (ukuran layar HP) */
+@media screen and (max-width: 600px) {
+    body {
+        padding: 20px;
+        justify-content: flex-start; /* Mengubah posisi konten agar mulai dari atas jika di HP */
+    }
+
+    h1 {
+        font-size: 1.8rem; /* Memperkecil ukuran judul di HP */
+    }
+
+    .profile-img {
+        width: 120px; /* Memperkecil gambar di HP */
+        height: 120px;
+    }
+
+    .navbar {
+        position: relative; /* Navigasi tidak lagi melayang, tapi mengikuti alur halaman */
+        margin-bottom: 30px;
+    }
+}/* Gaya untuk halaman ketika mode gelap aktif */
+body.dark-mode {
+    background-color: #f9fbfc;
+    color: #f4f7f6;
+}
+
+body.dark-mode h1 {
+    color: #ecf0f1;
+}
+
+body.dark-mode p {
+    color: #bdc3c7;
+}.navbar {
+    position: absolute;
+    top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fbfefe;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 5px 15px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #3498db;
+}
+
+.navbar a.active {
+    background-color: #27ae60; /* Berubah jadi hijau khas pesantren */
+    color: white;
+}
